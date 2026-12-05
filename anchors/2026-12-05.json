@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-05",
+ "stem": "2026-12-05",
+ "formula": "v2",
+ "root": "ce661392939a57e154cb73d5a586d0937ea20b0c9248743ea48d4380333bbab4",
+ "ledgers_digest": "e62efe104892a9a06007e827cfc4d0619388f70a35f4b400ed6e652714d1824b",
+ "track_record": {
+  "file": "predictions_public.json",
+  "sha256": "26997cf01c58d02614987d741d7b5eafdbd16d613ae8b3c9506945135674f242",
+  "rows": 249
+ },
+ "ts": 1796503394.126,
+ "time_source": "host clock (macOS NTP-synced)"
+}
