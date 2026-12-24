@@ -6716,5 +6716,30 @@
   "win": false,
   "chart": "archive/charts/2026-12-23-NQ-1.png",
   "stop": 28015.2
+ },
+ {
+  "id": "2026-12-24-GC-1",
+  "instrument": "GC",
+  "direction": "LONG",
+  "session": null,
+  "mkt_time": "2026-12-24 04:00:00+00:00",
+  "entry_ts": "2026-12-24T03:00:02.432166-05:00",
+  "entry_ts_display": "2026-12-24 03:00 (NY)",
+  "entry": 3672.1,
+  "entry_ref": 3672.1,
+  "entry_price": 3672.1,
+  "size": "1.00x",
+  "contracts": 2,
+  "trade_allowed": true,
+  "status": "resolved",
+  "exit_ts": "2026-12-24T12:00:00+00:00",
+  "exit_price": 3658.6,
+  "actual_direction": "SHORT",
+  "stop_hit": false,
+  "result_R": -0.543,
+  "result_R_unit": -0.543,
+  "win": false,
+  "chart": "archive/charts/2026-12-24-GC-1.png",
+  "stop": 3647.25
  }
 ]
